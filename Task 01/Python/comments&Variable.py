@@ -16,16 +16,9 @@
 name = "john "
 Age = 12
 
-# Python is a Dynamically-Typed Language with Optional Type Hinting
 
-# Python is a dynamically-typed language, which means that it does not enforce the data type of a variable at compile time. Instead, the data type is determined at runtime.
+# You can write variables in python using 3 ways
 
-# However, Python 3.5 and later versions also support optional type hinting, which allows developers to add type annotations to their code to specify the expected types of variables, function parameters, and return types.
-
-age : int = input("Enter your age : ")
-print(f"your age is {age}" )
-print(f"type of age is {type(age)}")
-
-x : int = 10
-y: str = "Hello"
-
+# Camel case - ahteshamAhmed
+# Pascal case - AhteshamAhmed
+# Snake case -  ahtesham_ahmed
